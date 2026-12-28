@@ -1,0 +1,7 @@
+{
+    "wave": 1, "start": {"x": 480, "y": 340}, "target": "turret_drone",
+    "positions": [{"x": 604,"y":340}, {"x": 836,"y":492}, {"x":836,"y":188}],
+    "volleyDegrees": [30, 0, 0],
+    "targetRadius": 22, "bulletRadius": 5, "hitProtection": 0.6,
+    "respawn": 1.2, "pushDuration": 0.22
+}

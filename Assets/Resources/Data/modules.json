@@ -1,0 +1,24 @@
+{
+  "items": [
+    {"id":"mod_chain_plus","name":"超导中继器","cap":2,"description":"闪电链多弹射 2 次，跳跃距离增加 50 像素。","style":0,"a":2,"b":50},
+    {"id":"mod_shock_nova","name":"感电过载核","cap":1,"description":"感电目标死亡时，在 115 像素内造成 28 + 3 × 波次伤害并扩散感电。","style":0,"a":28,"b":115,"c":3},
+    {"id":"mod_dash_bolt","name":"静电冲刺轨","cap":1,"description":"冲刺留下 2.4 秒电墙，每 0.3 秒造成 20 点电弧伤害。","style":0,"a":20,"b":2.4,"c":0.3},
+    {"id":"mod_storm_crit","name":"高压谐振器","cap":2,"description":"电弧暴击率增加 25%，暴击时再释放一道短电弧。","style":0,"a":0.25},
+    {"id":"mod_cluster_bomb","name":"子母破片弹","cap":1,"description":"爆炸散出 4 颗子炸弹，各造成原伤害的 45%。","style":1,"a":4,"b":0.45},
+    {"id":"mod_heavy_knock","name":"磁力冲击锤","cap":2,"description":"武器击退增加 60%，撞墙伤害增加 100%，撞击引发震屏。","style":1,"a":0.6,"b":1},
+    {"id":"mod_shrapnel_kill","name":"殉爆核心","cap":1,"description":"敌人死亡有 50% 概率在 85 像素内引爆，造成其最大生命 30% 的伤害。","style":1,"a":0.5,"b":85,"c":0.3},
+    {"id":"mod_salvo_reload","name":"齐射装填","cap":2,"description":"爆破武器冷却减少 20%，每第 3 次射击追加 1 枚追踪导弹。","style":1,"a":0.2,"b":3},
+    {"id":"mod_afterimage_slash","name":"残影斩击","cap":1,"description":"冲刺穿敌时向周围 115 像素挥斩，造成 38 点伤害。","style":2,"a":38,"b":115},
+    {"id":"mod_quick_charge","name":"极限电容","cap":2,"description":"穿敌和擦弹充能增加 50%，冲刺冷却减少 20%。","style":2,"a":0.5,"b":0.2},
+    {"id":"mod_vamp_pulse","name":"虹吸脉冲","cap":1,"description":"过载每命中一敌或清除一弹回复 2 生命，最多回复 20。","style":2,"a":2,"b":20},
+    {"id":"mod_overclock_ext","name":"永动超频","cap":2,"description":"超频延长 2 秒，期间暴击率增加 30%。","style":2,"a":2,"b":0.3},
+    {"id":"mod_prism_split","name":"折射棱镜","cap":1,"description":"光束首次命中向左右 30 度折射，各造成 40% 伤害。","style":3,"a":30,"b":0.4},
+    {"id":"mod_turret_overload","name":"炮台同步核","cap":1,"description":"释放过载时，所有炮台同步清除 140 像素内的敌弹。","style":3,"a":140},
+    {"id":"mod_pierce_mark","name":"穿甲标记","cap":2,"description":"穿透或持续激光命中后标记 3 秒，目标受到的伤害增加 18%。","style":3,"a":3,"b":0.18},
+    {"id":"mod_long_barrel","name":"聚焦镜组","cap":2,"description":"全武器射程增加 25%，距离越远增伤越高，最多增加 35%。","style":3,"a":0.25,"b":0.35},
+    {"id":"mod_nano_armor","name":"纳米再生甲","cap":2,"description":"生命上限增加 25，每波结束回复 15，每 15 秒增加一层护盾。","style":4,"a":25,"b":15,"c":15},
+    {"id":"mod_scrap_magnet","name":"量子回收器","cap":2,"description":"废料磁吸范围增加 80%，废料价值增加 20%。","style":4,"a":0.8,"b":0.2},
+    {"id":"mod_emergency_pulse","name":"应急熔断器","cap":1,"description":"生命受损时击退并清除 180 像素内的敌弹，冷却 6 秒。","style":4,"a":180,"b":6},
+    {"id":"mod_execute_chip","name":"斩杀协议芯片","cap":1,"description":"直接斩杀生命低于 18% 的普通敌人。","style":4,"a":0.18}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+    "name": "Overload.Editor",
+    "references": ["Overload.Core", "Overload.Unity"],
+    "includePlatforms": ["Editor"]
+}

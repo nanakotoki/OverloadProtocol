@@ -1,0 +1,5 @@
+{
+    "name": "Overload.Core",
+    "rootNamespace": "Overload.Core",
+    "noEngineReferences": true
+}

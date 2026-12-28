@@ -1,0 +1,27 @@
+{
+  "route":[1,2,4,5,7,10,13,15], "demoHp":0.72,
+  "waveShards":8, "bossShards":25, "winShards":60,
+  "prices":[30,60,100], "slotBonusAt":2,
+  "tech":[
+    {"name":"装甲扩容","description":"初始最大生命","values":[10,20,35],"labels":["+10","+20","+35"]},
+    {"name":"初始资金","description":"开局废料","values":[15,30,50],"labels":["+15","+30","+50"]},
+    {"name":"黑市人脉","description":"每波免费刷新","values":[1,1,2],"labels":["1 次","1 次，商品 +1","2 次，商品 +1"]},
+    {"name":"磁力线圈","description":"废料磁吸半径","values":[0.25,0.5,0.8],"labels":["+25%","+50%","+80%"]},
+    {"name":"电容预热","description":"过载充能效率","values":[0.1,0.2,0.3],"labels":["+10%","+20%","+30%"]},
+    {"name":"斩首算法","description":"对首领伤害","values":[0.08,0.16,0.25],"labels":["+8%","+16%","+25%"]}
+  ],
+  "achievements":[
+    {"name":"初次胜利","description":"通关任意模式","target":1},
+    {"name":"伏特先锋","description":"使用伏特原型机通关","target":1},
+    {"name":"钢铁壁垒","description":"使用壁垒重装机通关","target":1},
+    {"name":"幽影突袭","description":"使用幽影刺客机通关","target":1},
+    {"name":"极限实验","description":"使用实验体-09 通关","target":1},
+    {"name":"神话铸造","description":"合成一把 T4 武器","target":1},
+    {"name":"弹幕净空","description":"单次过载清除 15 颗敌弹","target":15},
+    {"name":"重击专家","description":"单局触发 20 次撞墙重击","target":20},
+    {"name":"四件共鸣","description":"单局激活任意四件套","target":1},
+    {"name":"完美猎杀","description":"无伤击败任意首领","target":1},
+    {"name":"千敌斩","description":"累计摧毁 1000 名敌人","target":1000},
+    {"name":"速战速决","description":"快速演示模式通关","target":1}
+  ]
+}

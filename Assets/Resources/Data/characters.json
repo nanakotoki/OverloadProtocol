@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"id":"core_volt","name":"伏特原型机","hp":80,"speed":240,"weapon":"arc_rifle","chargeBonus":0.1,"shockBonus":0.4,"color":"#38BDF8","dashes":1,"description":"感电增伤提升至 40%\n过载充能效率 +10%"},
+    {"id":"core_bastion","name":"壁垒重装机","hp":110,"speed":215,"weapon":"flak_cannon","wallBonus":0.5,"protection":0.85,"color":"#F59E0B","dashes":1,"description":"撞墙重击伤害 +50%\n受击无敌延长至 0.85 秒"},
+    {"id":"core_phantom","name":"幽影刺客机","hp":65,"speed":265,"weapon":"plasma_blade","dashes":2,"dashCut":0.25,"phaseDamage":20,"color":"#A78BFA","description":"双层冲刺，冷却 -25%\n穿敌额外造成 20 点伤害"},
+    {"id":"core_overclock","name":"实验体-09","hp":75,"speed":245,"weapon":"random","randomModule":true,"shopExtra":1,"scrapBonus":0.25,"vulnerability":0.25,"unlockCost":150,"color":"#10B981","dashes":1,"description":"商品 +1，废料获取 +25%\n受到的伤害 +25%"}
+  ]
+}

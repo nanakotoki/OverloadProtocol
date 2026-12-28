@@ -1,0 +1,19 @@
+{
+  "items": [
+    {"wave":1,"zone":"外环数据港","duration":25,"interval":1.6,"min":2,"max":2,"weights":[100,0,0,0,0,0,0,0],"scrapBonus":0},
+    {"wave":2,"zone":"外环数据港","duration":28,"interval":1.45,"min":2,"max":3,"weights":[75,25,0,0,0,0,0,0],"scrapBonus":0},
+    {"wave":3,"zone":"外环数据港","duration":30,"interval":1.25,"min":3,"max":3,"weights":[55,25,20,0,0,0,0,0],"scrapBonus":0},
+    {"wave":4,"zone":"外环数据港","duration":32,"interval":1.15,"min":3,"max":4,"weights":[40,20,20,20,0,0,0,0],"scrapBonus":0},
+    {"wave":5,"zone":"外环数据港","boss":"boss_drill"},
+    {"wave":6,"zone":"熔融能源井","duration":35,"interval":1.1,"min":4,"max":4,"weights":[1,1,1,1,0,1,1,0],"scrapBonus":0},
+    {"wave":7,"zone":"熔融能源井","duration":36,"interval":1.05,"min":4,"max":4,"weights":[1,1,1,1,1,1,1,0],"scrapBonus":0,"terrain":"charge2"},
+    {"wave":8,"zone":"熔融能源井","duration":38,"interval":1.0,"min":4,"max":5,"weights":[1,1,1,1,1,1,1,0],"scrapBonus":0},
+    {"wave":9,"zone":"熔融能源井","duration":38,"interval":0.95,"min":5,"max":5,"weights":[1,1,1,1,1,1,1,1],"scrapBonus":0,"terrain":"fence"},
+    {"wave":10,"zone":"熔融能源井","boss":"boss_twins"},
+    {"wave":11,"zone":"核心主脑塔","duration":40,"interval":1,"min":5,"max":5,"weights":[0,0,1,0,1,1,0,0],"scrapBonus":0},
+    {"wave":12,"zone":"核心主脑塔","duration":40,"interval":0.95,"min":5,"max":6,"weights":[0,1,0,1,0,0,0,1],"scrapBonus":0},
+    {"wave":13,"zone":"核心主脑塔","duration":42,"interval":0.9,"min":6,"max":6,"weights":[1,1,1,1,1,1,1,1],"scrapBonus":0,"terrain":"charge4_fence"},
+    {"wave":14,"zone":"核心主脑塔","duration":42,"interval":0.88,"min":6,"max":6,"weights":[1,1,1,1,1,1,1,1],"scrapBonus":0.3},
+    {"wave":15,"zone":"核心主脑塔","boss":"boss_overseer"}
+  ]
+}

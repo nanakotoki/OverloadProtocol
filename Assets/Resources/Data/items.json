@@ -1,0 +1,20 @@
+{
+  "items": [
+    {"id":"item_coolant","name":"液氮冷却液","rarity":1,"price":22,"cap":5,"description":"攻速 +14%\n移速 -4%","attack":0.14,"move":-0.04,"details":"全武器攻速 +14%，但移动速度 -4%"},
+    {"id":"item_scrap_claw","name":"贪婪采集臂","rarity":1,"price":22,"cap":4,"description":"废料价值 +15%\n拾取范围 +30%\n受伤 +8%","scrap":0.15,"magnet":0.3,"taken":0.08,"details":"废料掉落价值 +15%，拾取半径 +30%，但受到伤害 +8%"},
+    {"id":"item_alloy_plate","name":"复合装甲板","rarity":1,"price":24,"cap":5,"description":"生命上限 +18\n受击减伤 2 点\n移速 -3%","hp":18,"armor":2,"move":-0.03,"details":"最大生命 +18，每次受击固定减伤 2 点（最低扣 1 血），移速 -3%"},
+    {"id":"item_thruster","name":"矢量推进器","rarity":1,"price":22,"cap":4,"description":"移速 +12%\n冲刺冷却 -8%\n生命上限 -6","move":0.12,"dashCut":0.08,"hp":-6,"details":"移动速度 +12%，冲刺冷却 -8%，但最大生命 -6"},
+    {"id":"item_lens","name":"精密校准镜","rarity":2,"price":38,"cap":4,"description":"暴击率 +10%\n射程 +12%","crit":0.1,"reach":0.12,"details":"全武器暴击率 +10%，射程 +12%"},
+    {"id":"item_glass_core","name":"玻璃大炮核心","rarity":2,"price":40,"cap":3,"description":"伤害 +25%\n生命上限 -14","power":0.25,"hp":-14,"details":"全局伤害 +25%，但最大生命 -14"},
+    {"id":"item_mine_belt","name":"脉冲地雷包","rarity":2,"price":38,"cap":3,"description":"移动 260 像素布雷\n存在 10 秒\n叠加增伤 50%","distance":260,"duration":10,"radius":80,"damage":30,"perWave":6,"extra":0.5,"details":"每累计移动 260 像素 在身后埋设 1 颗发光地雷（存在 10 秒，触碰爆炸半径 80 像素，伤害 30 + 6×波次，叠加增伤 +50%）"},
+    {"id":"item_shield_cap","name":"废料护盾电容","rarity":2,"price":40,"cap":2,"description":"拾取 25 颗废料\n获得护盾\n最多 2 层","threshold":25,"limit":2,"details":"每拾取 25 颗废料自动获得 1 层抵挡单次伤害的临时青色护盾（同屏上限 2 层）"},
+    {"id":"item_combo_amp","name":"连击增幅器","rarity":3,"price":58,"cap":2,"description":"无伤每 4 秒\n伤害 +6% 至 5 层\n受伤清零","period":4,"power":0.06,"limit":5,"details":"每连续 4 秒 未受伤害，全局伤害 +6%（最多叠 5 层，受击清零；HUD 显示当前层数）"},
+    {"id":"item_deflect_field","name":"偏转力场","rarity":3,"price":60,"cap":2,"description":"18% 概率反弹\n普通敌弹\n反击伤害 ×3","chance":0.18,"multiplier":3,"details":"受到敌方普通弹幕命中时有 18% 概率免疫伤害并将该子弹反弹变青色飞向最近敌人（造成 3× 伤害）"},
+    {"id":"item_med_injector","name":"急救纳米针","rarity":3,"price":56,"cap":2,"description":"低于 30% 生命\n回复 35 并清弹\n每波一次","fraction":0.3,"heal":35,"radius":140,"details":"生命首次跌破 30% 时立刻回复 35 HP 并触发 140 像素 击退清弹波（每波限触发 1 次）"},
+    {"id":"item_pulse_magnet","name":"周期量子磁铁","rarity":3,"price":55,"cap":1,"description":"每 12 秒吸引\n全屏废料\n持续 0.6 秒","period":12,"duration":0.6,"details":"战斗中每 12 秒 自动触发一次 0.6 秒 全屏废料强吸（带翠绿脉冲环特效）"},
+    {"id":"item_over_battery","name":"双核超频电池","rarity":4,"price":85,"cap":1,"description":"过载保留 25 能量\n超频暴击 ×2.3","energy":25,"multiplier":2.3,"details":"过载脉冲释放后保留 25 点基础能量，且超频期间全武器暴击伤害从 1.8× 提升至 2.3×"},
+    {"id":"item_midas_chip","name":"炼金转化芯片","rarity":4,"price":85,"cap":1,"description":"进店废料 +15%\n每波最多 +60","fraction":0.15,"limit":60,"details":"每波结束进入商店时，当前剩余废料获得 +15% 复利利息（单波上限 +60 废料）"},
+    {"id":"item_phantom_cloak","name":"相位折射披风","rarity":4,"price":85,"cap":1,"description":"冲刺无敌 +0.12 秒\n结束发射\n6 颗追踪弹","duration":0.12,"count":6,"damage":28,"perWave":4,"details":"冲刺无敌帧延长 +0.12 秒，且冲刺结束瞬间向四周发射 6 颗追踪微光弹（每颗 28 + 4×波次 伤）"},
+    {"id":"item_execution_lens","name":"弱点解析核心","rarity":4,"price":88,"cap":1,"description":"首领与精英 +25%\n暴击 20% 概率\n附加易伤 1.5 秒","power":0.25,"chance":0.2,"duration":1.5,"extra":0.25,"details":"对 首领 与精英敌人伤害 +25%，且暴击时有 20% 概率使目标陷入 1.5 秒 易伤（受伤 +25%）"}
+  ]
+}

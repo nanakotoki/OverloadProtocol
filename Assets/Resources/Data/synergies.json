@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"name":"电弧","color":"#62DBFF","extraJumps":1,"extraShock":1.5,"burn":14,"burnPerWave":2},
+    {"name":"爆破","color":"#FFA462","blastBonus":0.25,"wallBonus":0.3,"push":60},
+    {"name":"过载","color":"#FFD35C","chargeBonus":0.25,"cooldownCut":0.1,"extend":0.25,"cap":3},
+    {"name":"光束","color":"#CBA4FF","rangeBonus":0.2,"pierce":1,"interval":0.7,"damage":22,"perWave":3}
+  ]
+}

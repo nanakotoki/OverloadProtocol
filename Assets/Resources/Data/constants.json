@@ -1,0 +1,20 @@
+{
+    "width": 1280, "height": 720, "hud": 64,
+    "left": 56, "right": 1224, "bottom": 44, "top": 636,
+    "cell": 120, "playerRadius": 14,
+    "dashDistance": 170, "dashTime": 0.16, "dashInvulnerability": 0.22,
+    "dashCooldown": 1.35, "afterimages": 4, "phaseStop": 0.028,
+    "maxEnergy": 100, "kill": 3, "eliteKill": 5, "grazeRadius": 36,
+    "graze": 18, "phase": 25,
+    "pulseRadius": 280, "pulseBase": 45, "pulsePerWave": 15,
+    "knockback": 140, "overclock": 4, "weaponCooldownFactor": 0.625,
+    "speedBonus": 0.2, "hitFlash": 0.07, "spawnWarning": 0.75,
+    "shockBonus": 0.2, "critCap": 0.85, "critFactor": 1.8,
+    "wallSpeed": 180, "wallWindow": 0.25, "wallCooldown": 0.4, "wallBase": 20,
+    "magnetRadius": 140, "magnetSpeed": 520, "droneSpeed": 560,
+    "refreshBase": 10, "refreshStep": 5, "sellFraction": 0.5,
+    "tierWeights": [75,20,5],
+    "chargeRadius": 64, "chargeSeconds": 2, "chargeAmount": 35,
+    "fenceWarning": 1.2, "fencePeriod": 6, "fenceDuration": 0.42,
+    "fenceDamage": 14, "beamRadius": 4, "beamCharge": 18
+}

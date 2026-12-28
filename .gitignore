@@ -1,0 +1,35 @@
+# Unity builds, imported assets and local tools
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+/Recordings/
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.pdb
+*.opendb
+*.unitypackage
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.keystore
+*.pfx
+*.pem
+*.key
+# Internal planning and local acceptance notes
+/AGENTS.md
+/overload_protocol_*.md
+/M*验收.md

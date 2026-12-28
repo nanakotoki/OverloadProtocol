@@ -1,0 +1,5 @@
+{
+    "name": "Overload.Unity",
+    "rootNamespace": "Overload.Presentation",
+    "references": ["Overload.Core", "UnityEngine.UI"]
+}
